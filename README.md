@@ -20,6 +20,5 @@ cmake --build build -j$(nproc)
 
 Nota em ambientes X11 / WSL: Caso o compositor Wayland não esteja disponível, execute com:
 
-Nota em ambientes X11 / WSL: Caso o compositor Wayland não esteja disponível, execute com:
-
+QT_QPA_PLATFORM=xcb ./build/agri_hmi
 
